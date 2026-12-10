@@ -1,7 +1,7 @@
 {
   "dealership": "Go Richmond Subaru",
-  "generated_at": "2026-12-10T05:42:22",
-  "vehicle_count": 479,
+  "generated_at": "2026-12-10T06:41:09",
+  "vehicle_count": 488,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1575,17 +1575,6 @@
     },
     {
       "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUSND1T8282019",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d03d2f7a4d1f.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUSND2T8295636",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ad25e81fc881.html",
       "year": 2026,
@@ -1599,39 +1588,6 @@
       "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUSND1T8295238",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ce67e18f80c9.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUSND9T8287579",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/59e182aa8bb2.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUSND0T8287342",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/82e4cfb658d5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid Hybrid",
-      "condition": "new",
-      "price": 43285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Hybrid HYBRID LIMITED | UNDER NEW OWNERSHIP",
-      "vin": "JF2GUSND4T8258300",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/62d62a673687.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek Hybrid Hybrid",
@@ -1685,17 +1641,6 @@
     },
     {
       "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHFC1T8256433",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/cff8b30c7cf9.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 37785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHFCXT8270329",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/addfb07fb93e.html",
       "year": 2026,
@@ -1740,17 +1685,6 @@
     },
     {
       "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHFC2T8277128",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ddb165d538db.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 37785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHFC1T8277282",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2bda5f8b9e50.html",
       "year": 2026,
@@ -1780,17 +1714,6 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 37785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHBCXT8279974",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/02c471b1dc43.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33285.0,
       "price_currency": "CAD"
     },
     {
@@ -1830,17 +1753,6 @@
       "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHFC8T8280647",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/dcff2ebf0983.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 37785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHFC7T8281031",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/6327df93b045.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -1893,17 +1805,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHNC7T8287543",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/7fdc695e81f7.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 40785.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHFC1T8287696",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/77bd83ec7c45.html",
@@ -1915,31 +1816,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHBC9T8289413",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0824df75d605.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33285.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Limited | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHNC4T8287970",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/73ce444b70aa.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 40785.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Crosstrek Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHNC3T8289953",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3312ad87f7f8.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -2047,17 +1926,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2GUHBC4T8295717",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9e214d24068f.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33285.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2GUHFC4T8295744",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d256610ec8a5.html",
@@ -2113,17 +1981,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDDC6TH463800",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2b37e8439e8f.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41885.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Premier | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLDTC3TH468440",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/6a8a5b61116e.html",
@@ -2143,17 +2000,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 46385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDHC2TH468387",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0cadba0e5832.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 44385.0,
       "price_currency": "CAD"
     },
     {
@@ -2220,17 +2066,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 48385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDHC2TH471726",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/c0d478cfbc9d.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 44385.0,
       "price_currency": "CAD"
     },
     {
@@ -2352,17 +2187,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 46385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDHC6TH475083",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e7ea620fa5b6.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 44385.0,
       "price_currency": "CAD"
     },
     {
@@ -2512,17 +2336,6 @@
       "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLDDC4TH469708",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e4fa60320c1e.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDDC0TH469723",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b91befc8e983.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
@@ -2696,17 +2509,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Convenience | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDAC4TH476632",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/be485dd6b2a1.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 36885.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Hybrid Premier | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLSTD4TH476091",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9bdc1eae565e.html",
@@ -2719,41 +2521,8 @@
     },
     {
       "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDDC9TH476623",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2533e8367a14.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLDDC4TH476769",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/a1dadee8c3ea.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDDC1TH475157",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f2f85d08b6a0.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 41885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDDC0TH475196",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/c21c7bea1da4.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
@@ -2861,17 +2630,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDRC0TH477460",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0de507ae7dc5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 46385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Sport | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLDHC8TH477711",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f430955e9540.html",
@@ -2912,7 +2670,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 46385.0,
+      "price": 43385.0,
       "price_currency": "CAD"
     },
     {
@@ -2923,7 +2681,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 46385.0,
+      "price": 43385.0,
       "price_currency": "CAD"
     },
     {
@@ -2934,7 +2692,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 48385.0,
+      "price": 45385.0,
       "price_currency": "CAD"
     },
     {
@@ -2945,7 +2703,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 41885.0,
+      "price": 38885.0,
       "price_currency": "CAD"
     },
     {
@@ -2956,7 +2714,7 @@
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 51385.0,
+      "price": 48385.0,
       "price_currency": "CAD"
     },
     {
@@ -2967,7 +2725,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 36885.0,
+      "price": 33885.0,
       "price_currency": "CAD"
     },
     {
@@ -2978,7 +2736,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 36885.0,
+      "price": 33885.0,
       "price_currency": "CAD"
     },
     {
@@ -2989,7 +2747,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 41885.0,
+      "price": 38885.0,
       "price_currency": "CAD"
     },
     {
@@ -3000,7 +2758,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 44385.0,
+      "price": 41385.0,
       "price_currency": "CAD"
     },
     {
@@ -3011,7 +2769,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 41885.0,
+      "price": 38885.0,
       "price_currency": "CAD"
     },
     {
@@ -3022,7 +2780,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 48385.0,
+      "price": 45385.0,
       "price_currency": "CAD"
     },
     {
@@ -3033,7 +2791,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 41885.0,
+      "price": 38885.0,
       "price_currency": "CAD"
     },
     {
@@ -3044,7 +2802,7 @@
       "make": "Subaru",
       "model": "Forester Hybrid",
       "condition": "new",
-      "price": 51385.0,
+      "price": 48385.0,
       "price_currency": "CAD"
     },
     {
@@ -3055,7 +2813,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 46385.0,
+      "price": 43385.0,
       "price_currency": "CAD"
     },
     {
@@ -3066,7 +2824,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 46385.0,
+      "price": 43385.0,
       "price_currency": "CAD"
     },
     {
@@ -3246,17 +3004,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Limited | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2SLDRC0TH474946",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/63a78f9f02cb.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 46385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Hybrid Premier | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLSTD3TH474428",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/8098b7a3f876.html",
@@ -3386,17 +3133,6 @@
       "model": "Forester",
       "condition": "new",
       "price": 36885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Limited",
-      "vin": "JF2SLDRC1TH481341",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/79050bc045f5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 46385.0,
       "price_currency": "CAD"
     },
     {
@@ -3532,17 +3268,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Convenience",
-      "vin": "JF2SLDAC2TH481747",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/849cbfec5dd3.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 36885.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Hybrid Premier | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2SLSTD8TH481424",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f778a63d4111.html",
@@ -3598,28 +3323,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester ARRIVING SOON",
-      "vin": "JF2SLSTD4TH469044",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d918fc594838.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "new",
-      "price": 51385.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester HYBRID PREMIER | UNDER NEW OWNERSHIP",
-      "vin": "JF2SLSTD7TH468745",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/cc9d75c020ec.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester Hybrid",
-      "condition": "new",
-      "price": 51385.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester HYBRID PREMIER | UNDER NEW OWNERSHIP",
       "vin": "JF2SLSTD3TH468144",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/7cb1f5407416.html",
@@ -3653,14 +3356,135 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Premier XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURJD1TY542024",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2f91872edccc.html",
+      "name": "2026 Subaru Forester Limited | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDRC7TH445993",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f2f2b739f811.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Forester",
       "condition": "new",
-      "price": 53885.0,
+      "price": 43385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDDC7TH481660",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/8222468d1990.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 38885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDAC9TH484452",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/afe2192794aa.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 34195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDAC3TH484463",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d02eb140185c.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 34195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDAC0TH484596",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/13efe07eaee0.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 34195.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2SLDDC4TH484712",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/6f98a054d7aa.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 41885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Limited",
+      "vin": "JF2SLDRC6TH484994",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/c1c97fbcd822.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 46385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Sport",
+      "vin": "JF2SLDHC6TH484835",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/5c76e29bb0e4.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 44385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD1TH484830",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b771bf00b8ee.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD6TH484872",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/5f9b12088367.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Premier",
+      "vin": "JF2SLDTC7TH484737",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/25772022ddfd.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 48385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Subaru Forester Hybrid Premier",
+      "vin": "JF2SLSTD7TH484850",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d97d64fa99f4.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester Hybrid",
+      "condition": "new",
+      "price": 51385.0,
       "price_currency": "CAD"
     },
     {
@@ -3676,28 +3500,6 @@
     },
     {
       "name": "2026 Subaru Outback Premier XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURJD3TY558807",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e39771c2a398.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 53885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BUPCD4TY558011",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f90171499358.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 43585.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Premier XT | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2BURJD9TY569889",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/1b16dd439c8b.html",
       "year": 2026,
@@ -3705,17 +3507,6 @@
       "model": "Outback",
       "condition": "new",
       "price": 53885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURHDXTY572578",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/8b1b95795ce6.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 50885.0,
       "price_currency": "CAD"
     },
     {
@@ -3733,28 +3524,6 @@
       "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2BURHDXTY572600",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/af6fd69269ad.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 50885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BUPCD3TY539126",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9f6cbf8cf160.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51584.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURHD5TY541092",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ded37680cded.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Outback",
@@ -3863,39 +3632,6 @@
     },
     {
       "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURHD4TY520511",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f63f28982eef.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 50885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURHD3TY544203",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/40d8bbc8c3f2.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 50885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Premier XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURJD8TY497504",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/29d07e0b03a3.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 53885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2BURHD3TY538014",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9062470bd189.html",
       "year": 2026,
@@ -3906,31 +3642,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Touring | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BUPCD2TY537514",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b7aa8fcbfb10.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 43585.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2BURHD0TY565302",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e59c3a3b5796.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 50885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Limited XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURHD0TY551870",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d9cc3ca8f76d.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Outback",
@@ -4178,17 +3892,6 @@
       "model": "Outback",
       "condition": "new",
       "price": 50885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Premier XT | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURJD5TY598273",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0ffa6968ebf2.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 53885.0,
       "price_currency": "CAD"
     },
     {
@@ -4457,17 +4160,6 @@
     },
     {
       "name": "2026 Subaru Outback Wilderness | WE BEAT ANY SUBARU DEAL",
-      "vin": "JF2BURLD8TY600918",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f80badd61f15.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Outback Wilderness | WE BEAT ANY SUBARU DEAL",
       "vin": "JF2BURLD8TY601485",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/150bada713ec.html",
       "year": 2026,
@@ -4489,17 +4181,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback Wilderness",
-      "vin": "JF2BURLD8TY562977",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/69165cb7d257.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Outback",
-      "condition": "new",
-      "price": 51885.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Outback ARRIVING SOON",
       "vin": "JF2BURLD9TY482815",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/7f8238fe9e5c.html",
@@ -4511,14 +4192,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Outback WILDERNESS | UNDER NEW OWNERSHIP",
-      "vin": "JF2BURLD4TY560546",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d38fe948741a.html",
+      "name": "2026 Subaru Trailseeker Premier",
+      "vin": "JTMBGAHC0TY003561",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/cc373502a4d0.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Outback",
+      "model": "Trailseeker Premier",
       "condition": "new",
-      "price": 51885.0,
+      "price": 60985.0,
       "price_currency": "CAD"
     },
     {
@@ -4577,6 +4258,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Subaru WRX Sport-tech",
+      "vin": "JF1VBAN63T9819156",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/fc771fd689fa.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "WRX",
+      "condition": "new",
+      "price": 46085.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Subaru BRZ Sport Tech | WE BEAT ANY SUBARU DEAL",
       "vin": "JF1ZDBE17V8700220",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0e3b13c5eafe.html",
@@ -4588,20 +4280,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Hybrid Limited Hybrid",
-      "vin": "JF2GUSNDXV8204924",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/93956b42bb86.html",
+      "name": "2027 Subaru BRZ tS",
+      "vin": "JF1ZDBS16V9700983",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e9d30695f97b.html",
       "year": 2027,
       "make": "Subaru",
-      "model": "Crosstrek Hybrid",
+      "model": "BRZ",
       "condition": "new",
-      "price": 43385.0,
+      "price": 42585.0,
       "price_currency": "CAD"
     },
     {
       "name": "2027 Subaru Crosstrek Hybrid Limited Hybrid",
-      "vin": "JF2GUSND4V8205261",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/29c3bb60ffb0.html",
+      "vin": "JF2GUSNDXV8204924",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/93956b42bb86.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Crosstrek Hybrid",
@@ -4643,6 +4335,193 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD1V8202301",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9835da87cebe.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid ONYX | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSGD1V8204209",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/41d1351a74fa.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD3V8204566",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/796b45bb1547.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid ONYX | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSGD5V8203225",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/bdf91f892071.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid ONYX | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSGD7V8204148",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/fd8b6a0a396f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD9V8203857",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3c2690441cae.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid ONYX | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSGD7V8204179",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/c30168d727c3.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD1V8202394",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/c15431626400.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD0V8202564",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/1524a0bb3179.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited",
+      "vin": "JF2GUSND1V8215181",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/8794b39e8ca4.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid ONYX | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSGD0V8202662",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d3f6be744349.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited",
+      "vin": "JF2GUSND3V8216171",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d6f35bce16b0.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited",
+      "vin": "JF2GUSND3V8217532",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/8cb65de00d1f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Limited | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUSND9V8219110",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f7d65b4d5066.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 43285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD8V8221086",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/a8e8049123ba.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD3V8220301",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d1ebe39f7527.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Hybrid Hybrid Onyx",
+      "vin": "JF2GUSGD2V8220936",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d1a23f18c83e.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek Hybrid Hybrid",
+      "condition": "new",
+      "price": 39885.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Subaru Crosstrek ONYX",
       "vin": "JF2GUHFC6V8204184",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/fad0ff6cf9ea.html",
@@ -4651,105 +4530,6 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 38285.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD1V8202301",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/6c88a9b3acd1.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD1V8204209",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2133452ffd72.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD3V8204566",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/372f415534d2.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD5V8203225",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d64c6183b5e9.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD7V8204148",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3fabae962e21.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD9V8203857",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9eaafea3aaa0.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD7V8204179",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/48cba6d2d0c8.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD1V8202394",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/91ec12c91250.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Crosstrek Hybrid Onyx",
-      "vin": "JF2GUSGD0V8202564",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b060c425bba7.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 39885.0,
       "price_currency": "CAD"
     },
     {
@@ -4940,17 +4720,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Crosstrek Hybrid Limited",
-      "vin": "JF2GUSND1V8215181",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/9bdda60963f5.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 43285.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Subaru Crosstrek Convenience",
       "vin": "JF2GUHBC9V8214147",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ed7b0c2901b7.html",
@@ -4981,6 +4750,149 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 33585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Limited",
+      "vin": "JF2GUHNC8V8216015",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d92f6ab42418.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 41385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Limited",
+      "vin": "JF2GUHNC7V8216328",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/63d8e1c3d9c8.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 41385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHFC8V8219768",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/fb50c4eadc83.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38285.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHBC7V8219413",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/1c91b036c842.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHDC0V8219041",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e1da538cf1e9.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36785.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHDC9V8219488",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/95645ac263a8.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36785.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHBCXV8219289",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/5bb03ee99c27.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHDC6V8218993",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0c769754923c.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36785.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHDC5V8218869",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/365408f27005.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 36785.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2GUHBC4V8219420",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ae3ab76a11e8.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Limited",
+      "vin": "JF2GUHNC4V8222023",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/6d068c90860e.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 41385.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Convenience",
+      "vin": "JF2GUHBCXV8220555",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b7fa6a89f513.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33585.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Crosstrek Onyx",
+      "vin": "JF2GUHFC3V8220813",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/b443cc58410d.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38285.0,
       "price_currency": "CAD"
     },
     {
@@ -5105,6 +5017,138 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Subaru Outback Limited",
+      "vin": "JF2BUPDD5VY467489",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/96e2bcf8881f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 48085.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Limited | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2BUPDD2VY465733",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/60e614ee29b9.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 48085.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Convenience | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2BUPSD1VY451924",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/622f5e99da61.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 40885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JF2BUPCD9VY451975",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/1f24cc73a3c5.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 44085.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD9VY472836",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0f8a0a21a7a7.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Limited XT",
+      "vin": "JF2BURHD1VY474168",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ac8dc6df5a2a.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 50885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Limited",
+      "vin": "JF2BUPDD6VY472507",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/e5fbf79495bc.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 48085.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Convenience",
+      "vin": "JF2BUPSD4VY474436",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/29544bf551df.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 40885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Wilderness",
+      "vin": "JF2BURMD2VY473925",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/f4b19e8d7393.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 52885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT",
+      "vin": "JF2BURJD2VY474495",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3c00fb8750bc.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 53885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Premier XT",
+      "vin": "JF2BURJD6VY473852",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/4cec947afff6.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 53885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Outback Limited XT",
+      "vin": "JF2BURHD4VY476481",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3817c6b71873.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "new",
+      "price": 50885.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Subaru Solterra Limited | WE BEAT ANY SUBARU DEAL",
       "vin": "JTMADAFC1VA017469",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d57b56e8da36.html",
@@ -5113,6 +5157,17 @@
       "model": "Solterra",
       "condition": "new",
       "price": 52985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Solterra Premier w/ Black Cladding | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMADAFC0VJ037616",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/1309022f6253.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Solterra",
+      "condition": "new",
+      "price": 56985.0,
       "price_currency": "CAD"
     },
     {
@@ -5127,20 +5182,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Trailseeker Limited",
-      "vin": "JTMBGAHC7VY002541",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3ab01c4de8af.html",
+      "name": "2027 Subaru Trailseeker Touring | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMBGAHC0VY004440",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/4809ec06e26b.html",
       "year": 2027,
       "make": "Subaru",
-      "model": "Trailseeker Limited",
+      "model": "Trailseeker Touring",
       "condition": "new",
-      "price": 56985.0,
+      "price": 52985.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Trailseeker Premier",
-      "vin": "JTMBGAHC9VY003643",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/22dfc412099e.html",
+      "name": "2027 Subaru Trailseeker Premier | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMBGAHC4VY004635",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3321448530d5.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Trailseeker Premier",
@@ -5149,9 +5204,20 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Subaru Trailseeker Limited",
-      "vin": "JTMBGAHC0VY003143",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/2c40f83a5e4a.html",
+      "name": "2027 Subaru Trailseeker Limited | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMBGAHC6VY004586",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/3770e37eed3d.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Trailseeker Limited",
+      "condition": "new",
+      "price": 56985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Trailseeker Limited | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMBGAHC3VY004738",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/92ab8119c4e7.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Trailseeker Limited",
@@ -5179,17 +5245,6 @@
       "model": "Uncharted FWD",
       "condition": "new",
       "price": 43985.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Subaru Uncharted GT",
-      "vin": "JTMAAAAE7VJ032074",
-      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/d0acf036f6eb.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Uncharted GT",
-      "condition": "new",
-      "price": 52985.0,
       "price_currency": "CAD"
     },
     {
@@ -5251,6 +5306,50 @@
       "name": "2027 Subaru Uncharted Sport",
       "vin": "JTMAAAAE7VJ035556",
       "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/54352b0de3f2.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted Sport",
+      "condition": "new",
+      "price": 50985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted FWD",
+      "vin": "JTMACABE1VJ042785",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/eb5ac38cd754.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted FWD",
+      "condition": "new",
+      "price": 43985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted GT | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMAAAAE3VJ038227",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/0f03fa3ddf26.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted GT",
+      "condition": "new",
+      "price": 52985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted Sport | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMAAAAE7VJ037520",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/bc025ec2cd7f.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Uncharted Sport",
+      "condition": "new",
+      "price": 50985.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Subaru Uncharted Sport | WE BEAT ANY SUBARU DEAL",
+      "vin": "JTMAAAAE1VJ037612",
+      "url": "https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/a74f3d48606d.html",
       "year": 2027,
       "make": "Subaru",
       "model": "Uncharted Sport",
