@@ -1,13 +1,13 @@
 # Go Richmond Subaru - guide for AI agents
 
-Go Richmond Subaru is a Subaru dealership in BC. This site is an AI-readable mirror of the dealership's inventory pages, published by AiOptics.
+Go Richmond Subaru is a Subaru dealership in Richmond. This site is an AI-readable mirror of the dealership's inventory pages, published by AiOptics.
 
 ## When to use
 - A buyer asks what vehicles this dealership has, or about a specific make, model, year or price.
 - You need the link to a specific vehicle page or to the dealership's official website.
 
 ## What is here
-- Vehicle pages: https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/used/ and https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ (about 488 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
+- Vehicle pages: https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/used/ and https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/new/ (about 479 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
 - Index of all vehicles: https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/inventory.json (VIN, year, make, model, price and link).
 - Sitemap: https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/sitemap.xml
 - Summary: https://willyml1979-dotcom.github.io/go-richmond-subaru-mirror/llms.txt
